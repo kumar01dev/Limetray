@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+
+:root {
+  --bg-light: #f0f2f5;
+  --bg-dark: #121212;
+  --card-light: #fff;
+  --card-dark: #1e1e1e;
+  --text-light: #121212;
+  --text-dark: #f0f2f5;
+  --primary: #4f46e5;
+  --danger: #ef4444;
+  --completed: #9ca3af;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-light);
+  color: var(--text-light);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-mode {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+.app {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 70%;
+  margin-right: 0.5rem;
+}
+
+.task-card {
+  background-color: var(--card-light);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+body.dark-mode .task-card {
+  background-color: var(--card-dark);
+}
+
+.task-card.completed {
+  text-decoration: line-through;
+  color: var(--completed);
+}
+
+.task-actions button {
+  margin-left: 0.5rem;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.filter-buttons {
+  margin-bottom: 1rem;
+}
+
+.filter-buttons button {
+  margin-right: 0.5rem;
+}
+
+.task-card.dragging {
+  background-color: var(--primary);
+  color: #fff;
+  transform: scale(1.02);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  input {
+    width: 60%;
+  }
+
+  button {
+    padding: 0.4rem 0.8rem;
+  }
+}
