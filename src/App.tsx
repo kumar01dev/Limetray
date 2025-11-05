@@ -14,7 +14,7 @@ const App: React.FC = () => {
     <TodoProvider>
       <div className={`app ${darkMode ? 'dark-mode' : ''}`}>
         <header>
-          <h1 className='text-center'>Task Manager</h1>
+          <h1 className='text-center text-4xl font-bold'>Task Manager</h1>
           <button onClick={toggleDarkMode}>
             {darkMode ? 'Light Mode' : 'Dark Mode'}
           </button>

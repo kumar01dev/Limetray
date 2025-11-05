@@ -40,10 +40,6 @@ header {
   margin-bottom: 1rem;
 }
 
-h1 {
-  margin: 0;
-  font-size: 2rem;
-}
 
 button {
   cursor: pointer;
@@ -78,9 +74,12 @@ input {
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
   transition: background-color 0.3s ease, transform 0.2s ease;
 }
+   
 
 body.dark-mode .task-card {
   background-color: var(--card-dark);
+  background-color: #1f2937; 
+  color: #9ca3af;
 }
 
 .task-card.completed {
@@ -112,7 +111,7 @@ ul {
   transform: scale(1.02);
 }
 
-/* Responsive */
+/* the responsiveness  */
 @media (max-width: 480px) {
   input {
     width: 60%;
