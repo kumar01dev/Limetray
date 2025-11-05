@@ -91,6 +91,16 @@ body.dark-mode .task-card {
   margin-left: 0.5rem;
 }
 
+.todo-input::placeholder {
+  color: #9ca3af; /* Light mode placeholder (gray-400) */
+  transition: color 0.3s ease;
+}
+
+/* Dark mode version */
+body.dark-mode .todo-input::placeholder {
+  color: #e4e4e7; /* zinc-200 in Tailwind palette */
+}
+
 ul {
   list-style: none;
   padding: 0;

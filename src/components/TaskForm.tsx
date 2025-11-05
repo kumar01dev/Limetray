@@ -14,6 +14,7 @@ const TaskForm: React.FC = () => {
   return (
     <form onSubmit={handleSubmit} style={{ display: 'flex', marginBottom: '1rem' }}>
       <input
+        className="todo-input"
         type="text"
         placeholder="Add a new task"
         value={title}
